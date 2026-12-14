@@ -1,0 +1,4 @@
+target/
+.self-updater/
+*.iml
+.idea/
